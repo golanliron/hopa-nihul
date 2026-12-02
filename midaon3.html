@@ -357,6 +357,7 @@ footer p + p{margin-top:6px}
 .chovret-row{display:flex;align-items:center;gap:18px;margin-top:18px;flex-wrap:wrap}
 .chovret-cover{display:block;width:150px;border-radius:10px;overflow:hidden;box-shadow:0 12px 30px rgba(35,31,32,.2);transform:rotate(-3deg);transition:transform .2s}
 .chovret-cover:hover{transform:rotate(0) scale(1.03)}
+.chovret-cover img{display:block;width:100%;height:auto;aspect-ratio:700/993;object-fit:cover}
 .btn-small{display:inline-block;background:var(--pink);color:#fff;font-weight:800;font-size:17px;text-decoration:none;border-radius:999px;padding:12px 24px;box-shadow:0 6px 0 var(--pink-deep)}
 .btn-small:active{transform:translateY(4px);box-shadow:0 2px 0 var(--pink-deep)}
 .note-tag{display:inline-block;margin-top:14px;font-weight:700;font-size:14px;background:var(--yellow);border-radius:999px;padding:6px 14px}
@@ -547,6 +548,10 @@ footer p + p{margin-top:6px}
               <figcaption>הקאפה, השלט והחוברות על השולחן</figcaption>
             </figure>
           </div>
+          <div class="chovret-row" style="margin-top:18px">
+            <a href="chovret-8-rechivim.pdf" target="_blank" rel="noopener" class="chovret-cover"><img src="photos/midaon3-chovret-cover.jpg" alt="עטיפת החוברת: 8 רכיבים בליווי בוגרים, 101 רעיונות" width="700" height="993" loading="lazy"></a>
+            <a href="chovret-8-rechivim.pdf" target="_blank" rel="noopener" class="btn-small">לחוברת המלאה ←</a>
+          </div>
         </div>
 
         <ol class="meets">
@@ -560,48 +565,15 @@ footer p + p{margin-top:6px}
         </ol>
 
         <div class="item y watch">
-          <h3>מפגש עם מנהלי רשת אמית</h3>
+          <h3>חשיפת תוכנית הבוגרים למנהלי רשת אמית ותחילת שיתוף פעולה עם הרשת ומנהלי בתי הספר</h3>
           <p>במפגש עם מנהלי רשת אמית, המנהלים בנו תוכנית שנתית מספטמבר עד אוגוסט ושיבצו בה פעולות מתוך שמונת רכיבי הליווי. הצגנו להם גם את אתר המענים ואת הכשרת הרכזים, ובבית ספר להדגמה שהקמנו ב־HOPA Secure הם ראו איך מיפוי של בוגר הופך לכרטיס מעקב שמאפשר לתעד את המשך הליווי.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- תחנה: 8 רכיבים, 101 רעיונות -->
-  <section class="chapter" aria-labelledby="h-chovret">
-    <span class="stop" aria-hidden="true"></span>
-    <div class="ch-content">
-      <div class="ch-icon" aria-hidden="true">📘</div>
-      <h2 id="h-chovret">8 רכיבים, 101 רעיונות שאפשר ליישם</h2>
-      <div class="ch-body">
-        <div class="mega watch">
-          <div class="mega-num"><span class="count" data-to="101">101</span></div>
-          <div class="mega-txt">רעיונות לליווי בוגרים, בחוברת שחילקנו בכנס</div>
-        </div>
-        <div class="item y watch">
-          <p>בחוברת שחילקנו בכנס ריכזנו רעיונות שעלו במפגש הרכזים החברתיים ב־21.10, לצד דוגמאות מהעבודה של הופה בבתי הספר. החוברת בנויה לפי שמונת הרכיבים של תוכנית הליווי: עבודה עם שותפים, עבודה עם שכבת י״ב, מאגר בוגרים, קשר שוטף, מענים וזכויות, קהילה ואירועים, תיעוד ומדידה ועבודה עם ההנהלה.</p>
-          <p class="chips-title">8 הרכיבים</p>
-          <ul class="chips">
-            <li>🤝 שותפים</li>
-            <li>🎓 שכבת י״ב</li>
-            <li>🗂️ מאגר בוגרים</li>
-            <li>📞 קשר שוטף</li>
-            <li>🧾 מענים וזכויות</li>
-            <li>🎉 קהילה ואירועים</li>
-            <li>📊 תיעוד ומדידה</li>
-            <li>🏫 עבודה עם ההנהלה</li>
-          </ul>
-          <div class="chovret-row">
-            <a href="chovret-8-rechivim.pdf" target="_blank" rel="noopener" class="chovret-cover"><img src="photos/midaon3-chovret-cover.jpg" alt="עטיפת החוברת: 8 רכיבים בליווי בוגרים, 101 רעיונות" width="700" height="993" loading="lazy"></a>
-            <a href="chovret-8-rechivim.pdf" target="_blank" rel="noopener" class="btn-small">לחוברת המלאה ←</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- תחנה: הצוות גדל -->
-  <section class="chapter alt" aria-labelledby="h-tzevet">
+  <section class="chapter" aria-labelledby="h-tzevet">
     <span class="stop" aria-hidden="true"></span>
     <div class="ch-content">
       <div class="ch-icon" aria-hidden="true">🌱</div>
@@ -619,7 +591,7 @@ footer p + p{margin-top:6px}
             <div class="team-badge" aria-hidden="true">3</div>
             <div>
               <h3>שלושה מלגאים</h3>
-              <p>לצוות מצטרפים גם שלושה מלגאים, שיסייעו ביצירת קשר עם הבוגרות והבוגרים.</p>
+              <p>לצוות מצטרפים גם שלושה מלגאים, מתוכם מלגאית דוברת ערבית, שיעסקו ביצירת קשר עם בוגרות ובוגרים שהקשר איתם נותק, אלה שמסומנים באדום במערכת של הופה.</p>
             </div>
           </div>
           <div class="team-card">
