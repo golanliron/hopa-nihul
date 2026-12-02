@@ -87,6 +87,8 @@ html,body{overflow-x:hidden}
   background:var(--paper);border:4px solid #F3D3E3;transition:border-color .4s,transform .4s cubic-bezier(.3,1.6,.5,1),background .4s}
 .chapter.reached .stop{border-color:var(--pink);background:var(--yellow);transform:scale(1.25)}
 .ch-icon{font-size:30px;line-height:1;margin-bottom:10px}
+.ch-icon svg{display:block;width:46px;height:46px}
+.pulse-item h3{padding-inline-end:26px}
 .chapter h2{font-weight:900;font-size:clamp(34px,6.4vw,64px);line-height:1;letter-spacing:-.035em}
 .chapter .sub{font-size:clamp(17px,2vw,20px);color:var(--ink-2);margin-top:12px;max-width:40ch}
 .ch-body{margin-top:34px;display:grid;gap:30px}
@@ -411,7 +413,7 @@ footer p + p{margin-top:6px}
   <section class="chapter" aria-labelledby="h-limudim">
     <span class="stop" aria-hidden="true"></span>
     <div class="ch-content">
-      <div class="ch-icon" aria-hidden="true">🔍</div>
+      <div class="ch-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></div>
       <h2 id="h-limudim">במהלך הלימודים</h2>
       <p class="sub">לזהות מוקדם ולפתוח שיחה</p>
       <div class="ch-body">
@@ -427,7 +429,7 @@ footer p + p{margin-top:6px}
   <section class="chapter alt" aria-labelledby="h-yb">
     <span class="stop" aria-hidden="true"></span>
     <div class="ch-content">
-      <div class="ch-icon" aria-hidden="true">🧭</div>
+      <div class="ch-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></div>
       <h2 id="h-yb">לקראת סיום י״ב</h2>
       <p class="sub">להכיר את האפשרויות ולהתכונן לצעד הבא</p>
       <div class="ch-body">
@@ -458,7 +460,7 @@ footer p + p{margin-top:6px}
   <section class="chapter" aria-labelledby="h-achrei">
     <span class="stop" aria-hidden="true"></span>
     <div class="ch-content">
-      <div class="ch-icon" aria-hidden="true">🤝</div>
+      <div class="ch-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></div>
       <h2 id="h-achrei">אחרי הסיום</h2>
       <p class="sub">שומרים על הקשר ומחברים למענה</p>
       <div class="ch-body">
@@ -521,7 +523,7 @@ footer p + p{margin-top:6px}
   <section class="chapter alt" aria-labelledby="h-tochnit">
     <span class="stop" aria-hidden="true"></span>
     <div class="ch-content">
-      <div class="ch-icon" aria-hidden="true">🏛️</div>
+      <div class="ch-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></div>
       <h2 id="h-tochnit">איך בונים תוכנית ליווי בבית הספר?</h2>
       <div class="ch-body">
         <div class="booth watch">
@@ -572,16 +574,68 @@ footer p + p{margin-top:6px}
     </div>
   </section>
 
-  <!-- תחנה: הצוות גדל -->
-  <section class="chapter" aria-labelledby="h-tzevet">
+  <!-- תחנה: אתר המענים -->
+  <section class="chapter" aria-labelledby="h-atar">
     <span class="stop" aria-hidden="true"></span>
     <div class="ch-content">
-      <div class="ch-icon" aria-hidden="true">🌱</div>
+      <div class="ch-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></div>
+      <h2 id="h-atar">אתר המענים של הופה גדל ומתרחב</h2>
+      <p class="sub">האתר של הופה בנובמבר, במספרים</p>
+      <div class="ch-body">
+        <div class="mega watch">
+          <div class="mega-num"><span class="count" data-to="1595">1,595</span></div>
+          <div class="mega-txt">גולשים נכנסו לאתר בנובמבר</div>
+        </div>
+        <div class="item">
+          <p>הם צפו ב־3,116 עמודים, וביקור ממוצע נמשך כשתי דקות וחצי.</p>
+        </div>
+
+        <div class="survey">
+          <h3 class="survey-title">מאגר המענים</h3>
+          <p class="survey-intro">באתר יש היום 1,150 מענים פעילים. בנובמבר צעירים פתחו 310 מענים שונים, ו־247 מהם יצרו קשר ישירות עם תוכנית: נכנסו לאתר שלה, התקשרו או שלחו הודעה.</p>
+          <div class="mini-nums">
+            <div><b>1,150</b>מענים פעילים באתר</div>
+            <div><b>310</b>מענים שצעירים פתחו בנובמבר</div>
+            <div><b>247</b>יצרו קשר ישיר עם תוכנית</div>
+            <div><b>35</b>פניות ישירות לצוות הופה</div>
+          </div>
+        </div>
+
+        <div class="item watch">
+          <h3>למי האתר מגיע</h3>
+          <p>607 מהגולשים הגדירו את עצמם כצעירים בני 18 עד 26, הקהל שבשבילו בנינו את האתר. עוד 149 הגדירו את עצמם כמלווים של צעירים: אנשי חינוך, הורים ואנשי מקצוע.</p>
+        </div>
+        <div class="item y">
+          <h3>הכי מחפשים: מלגות</h3>
+          <p>עמוד המלגות היה העמוד הנצפה ביותר באתר, יותר אפילו מדף הבית. אחריו הגיעו השכלה ופיתוח קריירה, ושירות צבאי ולאומי. רשימת המלגות לסטודנטים שפרסמנו בנובמבר הייתה המענה הנצפה ביותר בחודש.</p>
+        </div>
+        <div class="item">
+          <h3>35 פניות ישירות לצוות הופה</h3>
+          <p>22 בוגרים נרשמו למענה דרך הוואטסאפ, 10 צעירים ובני נוער מילאו את השאלון באתר, ו־3 פנו דרך טופס יצירת הקשר.</p>
+        </div>
+        <div class="item">
+          <h3>מכל הארץ</h3>
+          <p>הגולשים הגיעו מתל אביב, פתח תקווה, ירושלים, חיפה, באר שבע, נתניה ועוד.</p>
+        </div>
+        <div class="item y watch pulse-item">
+          <span class="live-dot" aria-hidden="true"></span>
+          <h3>חדש: הבינה המלאכותית מפנה להופה</h3>
+          <p>99 גולשים הגיעו אלינו דרך ChatGPT. כשצעירים שואלים בינה מלאכותית איפה מוצאים עזרה, היא כבר מפנה אותם להופה.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- תחנה: הצוות גדל -->
+  <section class="chapter alt" aria-labelledby="h-tzevet">
+    <span class="stop" aria-hidden="true"></span>
+    <div class="ch-content">
+      <div class="ch-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></div>
       <h2 id="h-tzevet">הצוות של הופה גדל</h2>
       <div class="ch-body">
         <div class="team watch">
           <div class="team-card big">
-            <div class="team-badge" aria-hidden="true">🧭</div>
+            <div class="team-badge" aria-hidden="true">מ</div>
             <div>
               <h3>מיטב, רכזת מענים ותוכניות</h3>
               <p>מיטב מצטרפת כרכזת מענים ותוכניות. היא תעקוב אחר פניות הבוגרים עד לקבלת מענה ותפתח קשרים עם גורמים בקהילה באזורי בתי הספר.</p>
@@ -595,7 +649,7 @@ footer p + p{margin-top:6px}
             </div>
           </div>
           <div class="team-card">
-            <div class="team-badge" aria-hidden="true">🤖</div>
+            <div class="team-badge" aria-hidden="true" style="font-size:20px">AI</div>
             <div>
               <h3>תכירו את הצוות הדיגיטלי של הופה</h3>
               <a class="btn-small" style="margin-top:12px" href="https://ai.hopa.org.il/" target="_blank" rel="noopener">לצוות הדיגיטלי ←</a>
@@ -646,7 +700,7 @@ footer p + p{margin-top:6px}
     function step(t){
       if (!t0) t0 = t;
       var k = Math.min(1, (t - t0) / dur);
-      el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3)));
+      el.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))).toLocaleString('en-US');
       if (k < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
