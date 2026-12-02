@@ -322,7 +322,12 @@ footer p + p{margin-top:6px}
 </style>
 <style>
 /* ---------- תוספות לגיליון נובמבר ---------- */
-.lede.lede-2{margin-top:14px;font-size:clamp(16px,2vw,19px);max-width:44ch}
+.hero{min-height:min(68svh,640px)}
+.title{font-size:clamp(46px,11vw,112px)}
+.intro{max-width:1160px;margin:0 auto;padding:64px var(--gutter) 0}
+.intro::before{content:"";display:block;width:64px;height:6px;border-radius:3px;background:var(--pink);margin-bottom:22px}
+.intro p{font-size:clamp(19px,2.4vw,24px);font-weight:500;line-height:1.6;max-width:46ch}
+.intro p + p{margin-top:16px;font-size:clamp(17px,2vw,20px);font-weight:400;color:var(--ink-2)}
 .booth .polaroid{max-width:520px}
 .path-steps.five{grid-template-columns:repeat(5,1fr)}
 .path-steps.five::before,.path-steps.five::after{right:10%;left:10%}
@@ -387,12 +392,15 @@ footer p + p{margin-top:6px}
       <span class="line" aria-hidden="true"><span class="w" style="--i:4">ועד</span> <span class="w" style="--i:5">ליווי</span></span>
       <span class="line" aria-hidden="true"><span class="w pink" style="--i:6">אחרי</span> <span class="w pink" style="--i:7">י״ב</span></span>
     </h1>
-    <p class="lede">במבואות חרמון התחילו החודש להשתמש בשאלונים חכמים כדי לזהות תלמידים שזקוקים לליווי. במנאראת טורעאן, השותפות עם מרכז ריאן מחברת צעירים להכשרה ולתעסוקה. ובתיכון חושן, בוגרים חזרו לבית הספר כדי לספר לתלמידים על הבחירות שעשו אחרי י״ב.</p>
-    <p class="lede lede-2">אלה תחנות שונות באותו מודל. כבר במהלך הלימודים צוות בית הספר יכול לזהות מי זקוק לעזרה ולהתחיל בשיחה. לקראת סיום י״ב, התלמידים נחשפים לאפשרויות שעומדות בפניהם. אחרי הסיום, רכזת או רכז הבוגרים שומרים איתם על קשר ועוזרים להם להגיע למענה שמתאים לצעד הבא שלהם.</p>
   </div>
   <div class="big-sun" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#sun"/></svg></div>
   <div class="scroll-cue" aria-hidden="true">גללו לאורך הדרך<span></span></div>
 </header>
+
+<section class="intro" aria-label="פתיחה">
+  <p>במבואות חרמון התחילו החודש להשתמש בשאלונים חכמים כדי לזהות תלמידים שזקוקים לליווי. במנאראת טורעאן, השותפות עם מרכז ריאן מחברת צעירים להכשרה ולתעסוקה. ובתיכון חושן, בוגרים חזרו לבית הספר כדי לספר לתלמידים על הבחירות שעשו אחרי י״ב.</p>
+  <p>אלה תחנות שונות באותו מודל. כבר במהלך הלימודים צוות בית הספר יכול לזהות מי זקוק לעזרה ולהתחיל בשיחה. לקראת סיום י״ב, התלמידים נחשפים לאפשרויות שעומדות בפניהם. אחרי הסיום, רכזת או רכז הבוגרים שומרים איתם על קשר ועוזרים להם להגיע למענה שמתאים לצעד הבא שלהם.</p>
+</section>
 
 <main class="journey" id="journey">
   <svg class="road" id="road" aria-hidden="true"><path class="ghost" id="roadGhost"/><path class="ink" id="roadInk"/></svg>
