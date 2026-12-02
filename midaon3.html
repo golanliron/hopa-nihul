@@ -90,6 +90,11 @@ html,body{overflow-x:hidden}
 .ch-icon svg{display:block;width:46px;height:46px}
 .pulse-item h3{padding-inline-end:26px}
 .laptop .screen svg{width:58%;height:58%}
+.partners{max-width:1000px;margin:0 auto;padding:64px var(--gutter) 10px;text-align:center}
+.partners h2{font-weight:900;font-size:clamp(28px,4.4vw,42px);letter-spacing:-.03em}
+.partner-logos{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.partner-logos li{width:clamp(96px,26vw,130px);background:#fff;border:1px solid rgba(35,31,32,.12);border-radius:18px;aspect-ratio:1;display:grid;place-items:center;padding:14px}
+.partner-logos img{max-width:100%;max-height:100%;object-fit:contain}
 .chapter h2{font-weight:900;font-size:clamp(34px,6.4vw,64px);line-height:1;letter-spacing:-.035em}
 .chapter .sub{font-size:clamp(17px,2vw,20px);color:var(--ink-2);margin-top:12px;max-width:40ch}
 .ch-body{margin-top:34px;display:grid;gap:30px}
@@ -565,6 +570,7 @@ footer p + p{margin-top:6px}
         </ol>
 
         <div class="item y watch">
+          <span class="booth-kicker">שיתופי פעולה</span>
           <h3>חשיפת תוכנית הבוגרים למנהלי רשת אמית ותחילת שיתוף פעולה עם הרשת ומנהלי בתי הספר</h3>
           <p>במפגש עם מנהלי רשת אמית, המנהלים בנו תוכנית שנתית מספטמבר עד אוגוסט ושיבצו בה פעולות מתוך שמונת רכיבי הליווי. הצגנו להם גם את אתר המענים ואת הכשרת הרכזים, ובבית ספר להדגמה שהקמנו ב־HOPA Secure הם ראו איך מיפוי של בוגר הופך לכרטיס מעקב שמאפשר לתעד את המשך הליווי.</p>
         </div>
@@ -664,6 +670,21 @@ footer p + p{margin-top:6px}
   <h2 id="h-finale">ממשיכים יחד</h2>
   <p>תודה לצוותי בתי הספר, לרכזות ולרכזים ולשותפים בקהילה, שעוזרים לצעירים למצוא את הצעד הבא ושומרים איתם על קשר גם אחריו.</p>
   <a class="btn" href="https://hopa.org.il" target="_blank" rel="noopener">לאתר הופה</a>
+</section>
+
+<section class="partners" aria-labelledby="h-partners">
+  <h2 id="h-partners">השותפים שלנו</h2>
+  <ul class="partner-logos">
+    <li><img src="photos/partners/berelowitz.jpg" alt="קרן ברלוביץ׳" loading="lazy"></li>
+    <li><img src="photos/partners/mega-or.png" alt="מגה אור" loading="lazy"></li>
+    <li><img src="photos/partners/jerusalem.png" alt="עיריית ירושלים" loading="lazy"></li>
+    <li><img src="photos/partners/welfare.png" alt="משרד הרווחה" loading="lazy"></li>
+    <li><img src="photos/partners/ort-israel.jpg" alt="אורט ישראל" loading="lazy"></li>
+    <li><img src="photos/partners/ort-arava.jpg" alt="אורט בית הערבה" loading="lazy"></li>
+    <li><img src="photos/partners/atid.jpg" alt="רשת עתיד" loading="lazy"></li>
+    <li><img src="photos/partners/yedidut.png" alt="הקרן לידידות" loading="lazy"></li>
+    <li><img src="photos/partners/yahalom.png" alt="יהלום ביאר שמאי" loading="lazy"></li>
+  </ul>
 </section>
 
 <footer>
